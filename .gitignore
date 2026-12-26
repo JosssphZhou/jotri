@@ -1,0 +1,8 @@
+*.xcuserstate
+xcuserdata/
+.DS_Store
+.build/
+DerivedData/
+*.xcresult
+Vendor/whisper.xcframework/
+Resources/ggml-*.bin

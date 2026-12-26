@@ -1,0 +1,53 @@
+{
+  "whisper.cpp": {
+    "origin": "https://github.com/ggml-org/whisper.cpp/releases/tag/b5907",
+    "revision": "5eaee0cc9024eb9e9a99469199920c8b7f5cb9ec",
+    "tag": "b5907",
+    "license": "MIT",
+    "license_url": "https://github.com/ggml-org/whisper.cpp/blob/5eaee0cc9024eb9e9a99469199920c8b7f5cb9ec/LICENSE",
+    "license_file": "LICENSE-whisper.cpp.txt",
+    "archive_url": "https://github.com/ggml-org/whisper.cpp/releases/download/b5907/whisper-b5907-xcframework.zip",
+    "archive_byte_length": 67242929,
+    "archive_sha256": "2482ad38f3c8f25a0521d284c9ad3e5838aaa812f57c936f32624b9b7b1bc36c",
+    "archive_member": "build-apple/whisper.xcframework",
+    "artifact": "whisper.xcframework",
+    "import": "whisper",
+    "linkage": "dynamic",
+    "tested_slices": [
+      "macos-arm64_x86_64",
+      "ios-arm64",
+      "ios-arm64_x86_64-simulator"
+    ],
+    "swift6_arm64_link_targets": [
+      "arm64-apple-ios18.0",
+      "arm64-apple-ios18.0-simulator",
+      "arm64-apple-macosx14.0"
+    ],
+    "runtime_version": "1.9.6-dev",
+    "tree_sha256": "e6516f290e4b60596758dd7257bd18c62422322669b8dee12e641e9c8001beed"
+  },
+  "Whisper": {
+    "origin": "https://huggingface.co/ggerganov/whisper.cpp/blob/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-small-q5_1.bin",
+    "revision": "5359861c739e955e79d9a303bcbc70fb988958b1",
+    "model": "small (multilingual)",
+    "quantization": "q5_1",
+    "license": "MIT",
+    "license_url": "https://github.com/openai/whisper/blob/main/LICENSE",
+    "license_file": "LICENSE-Whisper.txt",
+    "artifact": "ggml-small-q5_1.bin",
+    "artifact_url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-small-q5_1.bin?download=true",
+    "artifact_byte_length": 190085487,
+    "artifact_sha256": "ae85e4a935d7a567bd102fe55afc16bb595bdb618e11b2fc7591bc08120411bb"
+  },
+  "Silero": {
+    "origin": "https://huggingface.co/ggml-org/whisper-vad/blob/9ffd54a1e1ee413ddf265af9913beaf518d1639b/ggml-silero-v6.2.0.bin",
+    "revision": "9ffd54a1e1ee413ddf265af9913beaf518d1639b",
+    "model": "Silero VAD v6.2.0",
+    "license": "MIT",
+    "license_file": "LICENSE-Silero.txt",
+    "artifact": "ggml-silero-v6.2.0.bin",
+    "artifact_url": "https://huggingface.co/ggml-org/whisper-vad/resolve/9ffd54a1e1ee413ddf265af9913beaf518d1639b/ggml-silero-v6.2.0.bin",
+    "artifact_byte_length": 885098,
+    "artifact_sha256": "2aa269b785eeb53a82983a20501ddf7c1d9c48e33ab63a41391ac6c9f7fb6987"
+  }
+}
