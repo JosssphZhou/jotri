@@ -6,7 +6,7 @@
 
 ## 运行
 
-打开 `DayPage.xcodeproj`，选择 `DayPage` 和一台 iPhone 模拟器，按 ⌘R。随附的完整工程已经包含语音模型，首次启动不需要下载。安装到自己的 iPhone 时，在 Signing & Capabilities 中选择自己的开发团队和可用的 Bundle ID。
+打开 `DayPage.xcodeproj`，选择 `DayPage` 和一台 iPhone 模拟器，按 ⌘R。随附的完整工程已经包含语音模型，首次启动不需要下载。安装到 iPhone 时，在 Signing & Capabilities 中选择开发团队。早页的 App 标识为 `com.zhousefu.daypage`。其他开发团队需使用各自的 App 标识。
 
 - 最低系统为 iOS 18。开发和编译使用 Xcode 27.2、Swift 6。
 - 仅从 Git 获取源码时，先在本目录执行 `python3 Scripts/fetch-dependencies.py`。已有完整工程可以加 `--check` 离线核对。见[语音依赖与版本](Vendor/README.md)。
