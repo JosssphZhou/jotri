@@ -2,8 +2,6 @@
 
 早页可以在 iPhone 上将录音或文字整理成清单。选出最多三项优先事项，在手机上逐项完成，或打印在一张 A4 纸上。
 
-[查看可编辑的 Paper 设计稿](https://app.paper.design/file/01MARC4FVS9TVB1X4XHSX2V6T7/Pa1)
-
 ## 运行
 
 打开 `DayPage.xcodeproj`，选择 `DayPage` 和一台 iPhone 模拟器，按 ⌘R。随附的完整工程已经包含语音模型，首次启动不需要下载。安装到 iPhone 时，在 Signing & Capabilities 中选择开发团队。早页的 App 标识为 `com.zhousefu.daypage`。其他开发团队需使用各自的 App 标识。
